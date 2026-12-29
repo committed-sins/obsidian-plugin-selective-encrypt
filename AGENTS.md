@@ -7,3 +7,4 @@
 - Never retrieve real 1Password secrets in development checks. Mock the CLI boundary, invoke without a shell, and never log secrets or child-process output.
 - Do not deploy to a vault or convert existing notes without user authorization. Keep deployment paths and secret references out of versioned configuration.
 - Static tests do not establish live Obsidian/Tasks behavior; the user handles live testing by default.
+- Name agent branches `<agent>/<topic>`, for example `claude/save-backup`: two to four English words in kebab-case that say what the work is about. Rename generated names such as `claude/project-thread-x7k2p9` before the first push.
